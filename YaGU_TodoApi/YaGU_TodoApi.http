@@ -1,0 +1,6 @@
+@YaGU_TodoApi_HostAddress = http://localhost:5290
+
+GET {{YaGU_TodoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
